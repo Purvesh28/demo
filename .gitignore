@@ -1,17 +1,18 @@
-# Python
+ Python
 __pycache__/
 *.pyc
 *.pyo
-
-# Virtual Environment
-venv/
-env/
-.venv/
+*.pyd
+*.sqlite3
 
 # Django
 db.sqlite3
 media/
 staticfiles/
+
+# Virtual env
+venv/
+env/
 
 # Environment variables
 .env
@@ -22,3 +23,4 @@ staticfiles/
 
 # OS
 .DS_Store
+
